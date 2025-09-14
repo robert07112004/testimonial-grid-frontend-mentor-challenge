@@ -1,0 +1,119 @@
+html {
+    box-sizing: border-box;
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #e7eaee;
+}
+
+#main-container {
+    padding: 10% 5%;
+}
+
+[id^="container-"] {
+    margin-bottom: 20px;
+    padding: 25px 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+#container-1 { background-color: #7541c8; }
+#container-2 { background-color: #676d7e; }
+#container-3 { background-color: white; }
+#container-4 { background-color: #19212e; }
+#container-5 { background-color: white; margin-bottom: 0; }
+
+.profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    color: #cfcfcf;
+    margin-bottom: 15px;
+}
+
+.profile-pic {
+    border: 3px solid #cfcfcf;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    margin-right: 15px;
+}
+
+.profile-text {
+    display: flex;
+    flex-direction: column;
+}
+
+#profile-text-5 p, #profile-text-3 p {
+    font-style: bold;
+    color: #676d7e;
+}
+
+.profile-text p {
+    font-size: 1.05rem;
+}
+
+.highlight-text-white-container, .highlight-text {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.highlight-text-white-container {
+    color: #48556a;
+}
+
+.highlight-text {
+    color: white;
+}
+
+.normal-text-white-container {
+    color: #676d7e;
+}
+
+.normal-text {
+    color: #e7eaee;
+}
+
+@media (min-width: 576px) {
+    #main-container {
+        display: flex;
+        max-width: 1440px;
+        margin: 0 auto;
+    }
+
+    #container-5 {
+        flex-basis: 30%;
+    }
+
+    #main-left {
+        display: flex;
+        flex-direction: column;
+        flex-basis: 70%;
+        margin-right: 15px;
+    }
+
+    .grid-item {
+        margin-right: 15px;
+    }
+
+    #top, #bottom {
+        display: flex;
+        flex-basis: 50%;
+    }
+
+    #container-1 { flex-basis: 60%; }
+    #container-2 { flex-basis: 40%; }
+    #container-3 { flex-basis: 40%; margin-bottom: 0; }
+    #container-4 { flex-basis: 60%; margin-bottom: 0; }
+}
